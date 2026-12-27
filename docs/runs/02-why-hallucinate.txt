@@ -1,0 +1,15 @@
+An LLM might hallucinate due to several reasons:
+
+1. **Training Data Limitations**: The model is trained on a vast but finite dataset, which may not cover all topics comprehensively.
+
+2. **Pattern Recognition**: LLMs generate text based on patterns in the data, which can lead to plausible but incorrect outputs.
+
+3. **Ambiguity**: When faced with ambiguous prompts, the model may fill in gaps with invented information.
+
+4. **Lack of Real-World Understanding**: LLMs do not possess true understanding or awareness, leading to fabrications when they attempt to generate coherent responses.
+
+5. **Overgeneralization**: The model might apply learned patterns too broadly, resulting in inaccuracies.
+
+6. **Prompt Sensitivity**: Slight changes in input can lead to vastly different outputs, sometimes causing hallucinations.
+
+These factors contribute to the model's tendency to produce false or misleading information.

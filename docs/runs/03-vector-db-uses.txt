@@ -1,0 +1,5 @@
+1. **Recommendation Systems**: Vector databases can store user and item embeddings to provide personalized recommendations based on similarity.
+
+2. **Image and Video Retrieval**: They enable efficient searching and retrieval of images or videos by comparing feature vectors extracted from visual content.
+
+3. **Natural Language Processing (NLP)**: Vector databases support semantic search and text similarity tasks by storing word or sentence embeddings for quick retrieval and analysis.
